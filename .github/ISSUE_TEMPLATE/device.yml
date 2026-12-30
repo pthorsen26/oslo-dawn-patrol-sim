@@ -1,0 +1,60 @@
+name: Trainer or device report
+description: Tell us that a trainer, heart-rate strap or controller works, or that it does not.
+title: "[Device] "
+labels: ["device"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reports about devices that work are just as useful as reports about devices that do not.
+        Reports are public. Please leave out personal information, Strava keys and files from your rides.
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      description: Brand, model and year if you know it, for example Wahoo KICKR CORE (2018)
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware
+      description: Shown in the app from the maker of the device
+  - type: dropdown
+    id: result
+    attributes:
+      label: Does it work?
+      options:
+        - Everything works
+        - It connects, but something is wrong
+        - It is not in the list, or does not connect
+    validations:
+      required: true
+  - type: input
+    id: status
+    attributes:
+      label: What the start screen says next to the device
+      description: For example “standard FTMS, shifting in software”
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Power, cadence, resistance on climbs, shifting. What works, and what does not?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown at the top right of the start screen, for example 1.0.0-beta.1 (build 0123456789)
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and system
+      description: For example Chrome 131 on Windows
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: In the menu, open “Advanced and troubleshooting” and press “Copy the log” after connecting. Read it before you paste it; it contains the names of your Bluetooth devices.
+      render: text

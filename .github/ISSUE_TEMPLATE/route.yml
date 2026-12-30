@@ -1,0 +1,51 @@
+name: Something looks wrong on the route
+description: A house colour, a fence, trees, a building, the road or its markings do not match reality.
+title: "[Route] "
+labels: ["route"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The easiest way: press **Report** (or **M**) at the spot while you ride, and send it from the menu afterwards. The place is then filled in for you.
+        Reports are public. Please leave out personal information, Strava keys and files from your rides.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - House colour
+        - Fence/hedge
+        - Trees
+        - Building
+        - Road/markings
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: The distance shown on screen on the first lap, for example 12.34 km. Say if it is on the left or the right.
+    validations:
+      required: true
+  - type: input
+    id: road
+    attributes:
+      label: Road
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: How does it look in the simulator, and how is it in reality? You can paste a screenshot here with Ctrl+V. Please post only pictures you took yourself, without people or number plates.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown at the top right of the start screen, for example 1.0.0-beta.1 (build 0123456789)
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and system
+      description: For example Chrome 131 on Windows

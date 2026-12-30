@@ -1,0 +1,48 @@
+name: Bug
+description: Something in the app does not work as it should.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please look at the [troubleshooting table](https://pthorsen26.github.io/oslo-dawn-patrol-sim/docs/#troubleshooting) first.
+        Reports are public. Please leave out personal information, Strava keys and files from your rides.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What did you do, what happened, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: ride
+    attributes:
+      label: Mode and camera
+      description: For example Group 1, camera close behind
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: Only if it happened at a certain place, for example 12.34 km
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown at the top right of the start screen, for example 1.0.0-beta.1 (build 0123456789)
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and system
+      description: For example Chrome 131 on Windows
+  - type: input
+    id: graphics
+    attributes:
+      label: Graphics
+      description: Graphics card, image quality and frames per second (shown at the bottom right while you ride)
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Optional. In the menu, open “Advanced and troubleshooting” and press “Copy the log” right after it happened. Read it before you paste it; it contains the names of your Bluetooth devices.
+      render: text

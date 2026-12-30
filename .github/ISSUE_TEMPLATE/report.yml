@@ -1,0 +1,54 @@
+# The simulator opens this form already filled in (DP.issueUrl in src/core.js). The field ids must match the ones used there.
+# All fields are plain text fields, so that prefilling them from the link always works.
+name: Report from the simulator
+description: The simulator opens this form already filled in. Writing by hand? Use one of the other forms.
+title: ""
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The easiest way to report is from the simulator itself: press **Report** (or the **M** key) while you ride, and **Report a problem or idea** in the menu. The second one opens this form and fills in the fields below for you.
+        Reports are public. Please do not include personal information, Strava keys or files from your rides.
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      description: House colour, fence/hedge, trees, building, road/markings, the app or its menus, trainer/sensors/gears, speed or physics, graphics, idea, other
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is wrong, or what would you like? For a trainer or another device, write the brand and model. For a place in the world, how is it in reality? If you copied the picture in the simulator, paste it here with Ctrl+V.
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: Where on the lap, for example 12.34 km (12340 m from the start)
+  - type: input
+    id: road
+    attributes:
+      label: Road
+  - type: input
+    id: ride
+    attributes:
+      label: Mode and camera
+      description: For example Individual, camera close behind
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown at the top right of the start screen
+  - type: input
+    id: browser
+    attributes:
+      label: Browser
+      description: For example Chrome 131 on Windows
+  - type: input
+    id: graphics
+    attributes:
+      label: Graphics
+      description: Graphics card, image quality and frames per second

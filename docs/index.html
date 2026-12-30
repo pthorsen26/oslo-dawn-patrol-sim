@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oslo Dawn Patrol – user manual</title>
+<meta name="description" content="How to connect your trainer, ride the 35.8 km Oslo Dawn Patrol loop in 3D, and save the ride.">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#what">Skip to the manual</a>
+<header class="top"><div class="topIn">
+<svg viewBox="0 0 120 150" aria-hidden="true">
+    <ellipse cx="60" cy="141" rx="47" ry="7" fill="rgba(255,255,255,0.14)"/>
+    <g fill="#e63329" stroke="#e63329" stroke-linejoin="round" stroke-linecap="round">
+      <path stroke="none" d="M34 139c-9 0-10-12 0-13h16v13z M86 139c9 0 10-12 0-13H70v13z"/>
+      <path stroke="none" d="M37 129C29 101 34 78 60 76c26 2 31 25 23 53z"/>
+      <path fill="none" stroke-width="12" d="M41 90 23 68"/>
+      <path fill="none" stroke-width="12" d="M79 90l18 14"/>
+      <path stroke="none" d="M21 14c8 10 11 17 6 23 9 4 9 13 0 17 5 5 3 13-6 13s-11-8-6-13c-9-4-9-13 0-17-5-6-2-13 6-23z"/>
+      <path stroke="none" d="M97 102l-9 14h18z"/><circle stroke="none" cx="97" cy="119" r="3"/>
+      <circle stroke="none" cx="60" cy="60" r="17"/>
+      <path stroke="none" d="M42 55c1-20 14-30 27-34 14-4 23 2 25 12-6-4-14-2-18 6-2 6 0 11 1 16z"/>
+      <circle stroke="none" cx="95" cy="35" r="5.5"/>
+    </g>
+    <g fill="#b3241c">
+      <path d="M44 61c0 25 32 25 32 0-6 9-26 9-32 0z"/>
+      <path d="M41 57c10-5 28-5 38 0v-5c-10-4-28-4-38 0z"/>
+    </g>
+  </svg>
+<div><h1>Oslo <em>Dawn Patrol</em></h1><p>User manual, for version 1.0.0-beta.1</p></div>
+<p class="go"><a class="btn" href="../">Open the simulator</a></p>
+</div></header>
+<div class="wrap">
+<nav class="toc" aria-label="Contents"><details open><summary>Contents</summary><ol><li><a href="#what">What it is</a></li><li><a href="#need">What you need</a></li><li><a href="#quick">Quick start in five steps</a></li><li><a href="#connect">Connect your devices</a></li><li><a href="#modes">The three modes</a></li><li><a href="#screen">The screen explained</a></li><li><a href="#controls">Controls</a></li><li><a href="#speed">Your profile and your speed</a></li><li><a href="#ghosts">Best times and ghosts</a></li><li><a href="#save">Saving your ride</a></li><li><a href="#strava">Strava</a></li><li><a href="#pictures">Screenshots</a></li><li><a href="#graphics">Graphics and frame rate</a></li><li><a href="#report">Report a problem or an idea</a></li><li><a href="#troubleshooting">Troubleshooting</a></li><li><a href="#update">Updating, and riding offline</a></li><li><a href="#privacy">Privacy</a></li><li><a href="#safety">Safety</a></li><li><a href="#credits">Credits and licences</a></li></ol></details><script>if (matchMedia('(max-width: 860px)').matches) document.querySelector('nav.toc details').open = false;</script></nav>
+<main>
+<section id="what">
+<h2>What it is</h2>
+<p>Oslo Dawn Patrol is an indoor cycling simulator. You ride the real 35.8 km Oslo Dawn Patrol loop as a 3D model, on your own bike and smart trainer, in a web page. The loop has 578 m of climbing. It starts and ends at “Dildonissen”, the red gnome statue in Oslo gate, and goes out by Ekeberg, Kolbotn and Svartskog and back along the fjord.</p>
+<p>The trainer sends your watts to the page. The page works out how fast those watts would move you outdoors, and sends the gradient back to the trainer, so the climbs feel like climbs.</p>
+<ul>
+<li>There is nothing to install, no account and no subscription.</li>
+<li>The whole landscape is inside the page. Once it has opened, nothing more is downloaded while you ride.</li>
+<li>It is a private hobby project and a beta. It is not made by, or affiliated with, Zwift, Wahoo, Strava or the Oslo Dawn Patrol organisers.</li>
+</ul>
+<figure><img src="img/start-line.jpg" width="1280" height="720" loading="lazy" alt="The rider and two road captains at the start, with the red gnome statue in the roundabout"><figcaption>The start in Oslo gate, here in Group 1 with the two road captains in front.</figcaption></figure>
+</section>
+<section id="need">
+<h2>What you need</h2>
+<ul>
+<li><b>A computer with Bluetooth</b> and <b>Google Chrome</b> or <b>Microsoft Edge</b>. Firefox and Safari cannot connect to Bluetooth trainers from a web page. The simulator is made for a computer screen and has not been tested on phones or tablets.</li>
+<li><b>A smart trainer</b> that uses Bluetooth. See <a href="#connect">Connect your devices</a> for the types that work.</li>
+<li><b>A graphics card that can draw 3D.</b> The picture adapts to what your computer can handle, and there is a <a href="#graphics">performance test</a> in the menu.</li>
+<li><b>Optional:</b> a Bluetooth heart-rate strap, and Zwift Ride controllers for shifting.</li>
+</ul>
+<p>No trainer yet? Press <b>Try without a trainer</b> and ride with the keyboard: <kbd>W</kbd> starts you at 180 W, then <kbd>W</kbd> and <kbd>S</kbd> add or remove 10 W.</p>
+<p>The page is about 44 MB. The first time, it can take a while on a slow connection.</p>
+</section>
+<section id="quick">
+<h2>Quick start in five steps</h2>
+<ol class="steps">
+<li><b>Open the simulator.</b> Go to <a href="https://pthorsen26.github.io/oslo-dawn-patrol-sim/">pthorsen26.github.io/oslo-dawn-patrol-sim</a> in Chrome or Edge. Wait until the loading bar on the start screen is gone.</li>
+<li><b>Connect the trainer.</b> Close Zwift and other training apps, pedal a few turns to wake the trainer, press <b>Connect</b> next to “Smart trainer”, and pick it in the browser’s list. <b>Shifting with the bike’s own gears?</b> Then set “Gears” to <b>Normal gears on the bike</b>. Otherwise the climbs will feel wrong.</li>
+<li><b>Enter your weight.</b> Type your weight, and the weight of the bike with everything you wear and carry (for most riders 11–13 kg). Speed on the climbs depends on it. In pounds? Divide by 2.2.</li>
+<li><b>Choose how to ride.</b> <b>Individual</b> is the best choice for the first lap. Then press <b>Start</b>.</li>
+<li><b>Pedal.</b> The clock starts with your first pedal strokes. Press <kbd>Space</kbd> to pause. When you are done, press <b>End and save</b>.</li>
+</ol>
+<figure><img src="img/start.jpg" width="1280" height="720" loading="lazy" alt="The start screen with the three steps Connect, You and Ride"><figcaption>The start screen. Everything you need is in the three boxes; the rows below them open more settings.</figcaption></figure>
+</section>
+<section id="connect">
+<h2>Connect your devices</h2>
+<p>Press <b>Connect</b> next to the device on the start screen. The browser then shows its own list of devices nearby. Pick yours and confirm. You do not have to pair the device in the settings of your computer first.</p>
+<p>A web page may only see a device you have picked yourself, so you connect again each time you open the simulator. </p>
+<p><b>If the trainer drops out during a ride,</b> a message in the middle of the screen says so, and the simulator tries to reconnect by itself for about five minutes. Your ride is kept. If the trainer does not come back, press <kbd>Space</kbd> and then <b>Connect the trainer again</b>. The same button is there while it is still trying.</p>
+<div class="note"><p><b>One app at a time.</b> Most trainers and controllers talk to one app at a time over Bluetooth. Close Zwift, the Wahoo app and similar apps on the computer <em>and</em> on your phone before you connect.</p></div>
+<h3 id="trainer">Smart trainer</h3>
+<p>The list shows devices that announce the standard fitness service (FTMS) or a cycling power service, and devices whose name starts with KICKR or Wahoo. After connecting, the text next to “Smart trainer” tells you how the trainer is controlled:</p>
+<div class="tbl"><table>
+<thead><tr><th>The text says</th><th>What it means</th></tr></thead><tbody>
+<tr><td>Zwift protocol, the trainer does the shifting</td><td>The trainer knows virtual gears. It gets the gear, your weight and the gradient, and makes the resistance itself.</td></tr>
+<tr><td>standard FTMS, shifting in software</td><td>The trainer uses the common standard. The simulator changes the resistance to imitate the gear you are in.</td></tr>
+<tr><td>standard FTMS, you shift on the bike</td><td>You have chosen normal gears on the bike. The trainer follows the gradient.</td></tr>
+<tr><td>power only, no control of the resistance</td><td>The simulator reads your watts but cannot set the resistance.</td></tr>
+</tbody></table></div>
+<h3 id="kickr">The original Wahoo KICKR CORE</h3>
+<p>Connect it like any other trainer; it shows up in the list with a name that starts with KICKR. What it can do depends on its firmware, so update it in the Wahoo app first. Then look at the text on the start screen:</p>
+<ul>
+<li>“Zwift protocol” or “standard FTMS”: the simulator controls the resistance, and you can shift with the arrow keys or the Zwift Ride controllers.</li>
+<li>“power only”: the firmware offers neither of the two ways to control the trainer. Update it and connect again.</li>
+</ul>
+<h3>Other trainers with FTMS</h3>
+<p>Any trainer that supports the Bluetooth standard FTMS (Fitness Machine Service) should work. The simulator tries the Zwift protocol first and falls back to FTMS. You can force one of them under <b>Advanced and troubleshooting → Virtual shifting on the trainer</b>.</p>
+<p>With standard FTMS and virtual shifting, two fields in the same place make the gears feel right:</p>
+<ul>
+<li><b>Physical gear ratio (chainring/sprocket):</b> the teeth in front divided by the teeth at the back of the gear the chain is in. For 40 and 14 it is 2.857, which is the value set from the start. Leave the chain in that gear.</li>
+<li><b>Weight the trainer assumes:</b> the rider weight the trainer uses for its own calculation. The value from the start is 85 kg. If climbs feel too light, lower it; if they feel too heavy, raise it.</li>
+</ul>
+<h3>Power-only trainers and power meters</h3>
+<p>A trainer or power meter that only sends power can be used too. Your speed is worked out from the watts as usual, but the resistance does not follow the gradient. You make the resistance yourself, with the gears on the bike. The dot next to “Trainer” is then yellow instead of green, and the gear display is hidden.</p>
+<h3 id="buttons">Zwift Ride controllers</h3>
+<p>Press <b>Connect</b> next to “Zwift Ride buttons” and pick the left controller; it passes on the presses from both sides. If the list is empty, press <b>Show all Zwift devices</b> on the start screen.</p>
+<p>If the message says that the buttons are locked by their firmware, the controllers hide their Bluetooth service until Zwift has unlocked them. Start Zwift once, connect the controllers there, close Zwift and try again. The arrow keys always work.</p>
+<h3 id="gears">Ordinary gears on the bike</h3>
+<p>If you want to shift with the derailleurs on your bike, choose <b>Normal gears on the bike</b> under “Gears”. Shift as you do outdoors; the trainer follows the gradient. The gear display is hidden, and the arrow keys and shift buttons only show a reminder.</p>
+<div class="pair"><figure class="narrow"><img src="img/connect.jpg" width="357" height="393" loading="lazy" alt="The Connect box with all three devices connected, and Gears set to buttons or arrow keys"><figcaption>Virtual gears: the trainer does the shifting.</figcaption></figure><figure class="narrow"><img src="img/connect-bikegears.jpg" width="357" height="393" loading="lazy" alt="The Connect box with Gears set to normal gears on the bike"><figcaption>Normal gears on the bike.</figcaption></figure></div>
+<h3>Heart-rate strap</h3>
+<p>Any strap with the standard Bluetooth heart-rate service works. Put it on first; most straps only switch on when they touch your skin. If your trainer passes on heart rate through the Zwift protocol, that value is used when no strap is connected.</p>
+</section>
+<section id="modes">
+<h2>The three modes</h2>
+<p>You choose the mode in box 3 before you press Start. It stays the same for the whole ride.</p>
+<h3>Individual</h3>
+<p>Only your own watts, with no draft. You can ride alone, or against ghosts that ride your best times. See <a href="#ghosts">Best times and ghosts</a>.</p>
+<h3>Group 1 and Group 2</h3>
+<p>Two road captains ride side by side in front of you and set the pace. They ride at the pace of a real group: faster in some places, slower in others. The start screen shows the average speed, the lap time, and how many watts it takes for <em>your</em> weight and riding position to stay with them. For a 75 kg rider with the standard settings:</p>
+<div class="tbl"><table>
+<thead><tr><th></th><th class="n">Average</th><th class="n">Lap</th><th class="n">Your power</th><th class="n">Hardest minute</th></tr></thead><tbody>
+<tr><th>Group 1</th><td class="n">27.2 km/h</td><td class="n">1:19 h</td><td class="n">about 160 W</td><td class="n">about 380 W</td></tr>
+<tr><th>Group 2</th><td class="n">24.6 km/h</td><td class="n">1:27 h</td><td class="n">about 130 W</td><td class="n">about 340 W</td></tr>
+</tbody></table></div>
+<ul>
+<li><b>Draft.</b> Close behind the captains the air resistance is 25% lower. It fades out as the gap grows from 1 to 8 metres. The word DRAFTING shows when you have it.</li>
+<li><b>No passing.</b> You cannot ride past them, however hard you push. You are held 0.4 m behind their wheels.</li>
+<li><b>They do not wait.</b> If you drop behind, they ride on at their own pace. They only stop when the ride is paused, or when you stand still without pedalling.</li>
+<li><b>Best times and ghosts are not used</b> in the groups. Your segment times are shown, without comparison.</li>
+</ul>
+<h3 id="sprint">The free sprint and the waiting point</h3>
+<p>There is one exception to “no passing”: the segment <b>Svartskog ODP sprint</b>, from 16.0 to 18.3 km. It is 2.4 km long, mostly uphill. There you may go as fast as you like.</p>
+<ol>
+<li>A message appears 300 m before the start line: “Free speed on the ODP sprint – you may pass”.</li>
+<li>Between the start line and the finish line you can ride past the captains. They keep their own pace.</li>
+<li>If you are ahead of them when you cross the finish line, the simulator brakes for you. You roll through the first bend and stop just after it, about 95 m past the line.</li>
+<li>There you wait. The message shows how long it is until the captains arrive. The clock keeps running, as it would outdoors. When they have passed, you ride on behind them.</li>
+</ol>
+<p>If you are behind them at the finish line, nothing happens. You just carry on.</p>
+<div class="pair"><figure><img src="img/sprint-ahead.jpg" width="1280" height="720" loading="lazy" alt="Riding behind the road captains by the fjord with the message Free speed on the ODP sprint, you may pass"><figcaption>Just before the free sprint.</figcaption></figure><figure><img src="img/waiting.jpg" width="1280" height="720" loading="lazy" alt="The rider has stopped after the bend and waits for the road captains"><figcaption>Waiting for the captains after the sprint.</figcaption></figure></div>
+</section>
+<section id="screen">
+<h2>The screen explained</h2>
+<figure><div class="labelled"><img src="img/screen.jpg" width="1280" height="720" loading="lazy" alt="The simulator during an Individual ride, with numbers from 1 to 9 on the parts of the screen">
+<i style="left:19%;top:5.2%" aria-hidden="true">1</i><i style="left:19%;top:14.5%" aria-hidden="true">2</i><i style="left:19%;top:24%" aria-hidden="true">3</i><i style="left:19%;top:33.5%" aria-hidden="true">4</i><i style="left:70.9%;top:4.6%" aria-hidden="true">5</i><i style="left:70.9%;top:13.2%" aria-hidden="true">6</i><i style="left:80.9%;top:15.6%" aria-hidden="true">7</i><i style="left:80.9%;top:32.8%" aria-hidden="true">8</i><i style="left:58.7%;top:93.3%" aria-hidden="true">9</i>
+</div><figcaption>An Individual ride on Ekebergveien, with the grey ghost of the best lap just ahead.</figcaption></figure>
+<ol class="legend">
+<li><b>Power</b> in watts, right now. The bar below it shows the power zone, from the FTP in the menu.</li>
+<li><b>Speed, average power, cadence and heart rate.</b> The speed turns blue, and “Slowing for the bend” appears, when a bend or descent limits you.</li>
+<li><b>Gear</b> from 1 to 24, with the gear ratio. It is hidden when you use normal gears on the bike.</li>
+<li><b>Segment.</b> From 400 m before the start of a segment you see its name and length. On the segment: your time, the time you are ahead (−) or behind (+) your best, and the metres left. Gates over the road mark the start (green) and the finish (orange).</li>
+<li><b>Time, distance, metres climbed, energy and lap.</b> Time only counts while you are moving.</li>
+<li><b>Gradient and the road ahead.</b> The profile shows the last 300 m and the next 2.7 km. Colours:
+ <span class="sw" style="background:#5aa9e6"></span>downhill, <span class="sw" style="background:#57d18a"></span>flat (up to 2%), <span class="sw" style="background:#ffd166"></span>2–5%, <span class="sw" style="background:#ff8a3d"></span>5–8%, <span class="sw" style="background:#ff5a4f"></span>8% or more. An orange line along the top marks a segment.</li>
+<li><b>Map and full profile.</b> The white dot is you, the grey dot is the ghost for the whole lap, and a yellow-green dot is the road captains.</li>
+<li><b>Gap.</b> In Individual: the time you are ahead (−) or behind (+) your best lap. In a group: the distance to the road captains, and DRAFTING when you have a draft.</li>
+<li><b>Status and buttons.</b> The dots are green when a device is connected, yellow while it connects or when only power is available, and red when the connection is lost. Then frames per second (not shown in this picture), and buttons to report a place, take a screenshot and open the menu.</li>
+</ol>
+</section>
+<section id="controls">
+<h2>Controls</h2>
+<div class="tbl"><table><caption>Keyboard</caption><tbody>
+<tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Shift up and down (<kbd>+</kbd> and <kbd>-</kbd> work too)</td></tr>
+<tr><td><kbd>Space</kbd> or <kbd>Esc</kbd></td><td>Pause and menu; press again to continue</td></tr>
+<tr><td><kbd>C</kbd></td><td>Change camera: from the bike, close behind, from the side, drone</td></tr>
+<tr><td><kbd>H</kbd></td><td>Hide or show the numbers</td></tr>
+<tr><td><kbd>R</kbd></td><td>Route line on the road, on or off</td></tr>
+<tr><td><kbd>P</kbd></td><td>Take a screenshot</td></tr>
+<tr><td><kbd>M</kbd></td><td>Report this place; then <kbd>1</kbd>–<kbd>6</kbd> for the category</td></tr>
+<tr><td><kbd>F</kbd></td><td>Full screen, on or off</td></tr>
+<tr><td><kbd>W</kbd> <kbd>S</kbd></td><td>More or fewer watts (only without a trainer)</td></tr>
+</tbody></table></div>
+<div class="tbl"><table><caption>Zwift Ride controllers</caption><tbody>
+<tr><td>Shift buttons, right</td><td>Harder gear (hold to keep shifting)</td></tr>
+<tr><td>Shift buttons, left</td><td>Easier gear (hold to keep shifting)</td></tr>
+<tr><td>Brake levers</td><td>Brake. A light touch is ignored, and the brake lets go if you keep pedalling with the lever held in.</td></tr>
+<tr><td><kbd>A</kbd></td><td>Pause and menu</td></tr>
+<tr><td><kbd>Y</kbd></td><td>Change camera</td></tr>
+<tr><td><kbd>Z</kbd></td><td>Hide or show the numbers</td></tr>
+<tr><td><kbd>B</kbd></td><td>Take a screenshot</td></tr>
+<tr><td>Up arrow, left controller</td><td>Report this place</td></tr>
+</tbody></table></div>
+<div class="pair"><figure><img src="img/cam-pov.jpg" width="960" height="540" loading="lazy" alt="The view from the bike"><figcaption>From the bike</figcaption></figure><figure><img src="img/cam-follow.jpg" width="960" height="540" loading="lazy" alt="The view from close behind"><figcaption>Close behind</figcaption></figure><figure><img src="img/cam-side.jpg" width="960" height="540" loading="lazy" alt="The view from the side"><figcaption>From the side</figcaption></figure><figure><img src="img/cam-drone.jpg" width="960" height="540" loading="lazy" alt="The view from above and behind"><figcaption>Drone</figcaption></figure></div>
+</section>
+<section id="speed">
+<h2>Your profile and your speed</h2>
+<p>The simulator does not guess and has no hidden bonus. In every moment it compares the force from your pedals with the forces that hold you back:</p>
+<ul>
+<li><b>Gravity</b>, from the gradient and the total weight. This decides almost everything on the climbs.</li>
+<li><b>Air resistance</b>, from your riding position. It grows quickly with speed and decides most on the flat.</li>
+<li><b>Rolling resistance</b>, from the tyres and the road.</li>
+</ul>
+<p>Before that, 2.5% of your watts are taken off for the chain and bearings. The watts on the screen and in the file are what the trainer measured. There is no wind, and the air density is that of 15 °C at sea level.</p>
+<div class="tbl"><table><caption>The settings, and where to find them</caption>
+<thead><tr><th>Setting</th><th class="n">From the start</th><th>Typical values</th></tr></thead><tbody>
+<tr><td>Your weight</td><td class="n">75 kg</td><td>Your own, without clothes and shoes.</td></tr>
+<tr><td>Bike and gear</td><td class="n">12 kg</td><td>The bike, plus 3–4 kg for clothes, shoes, helmet, bottles and tools: 11–13 kg in all for most riders.</td></tr>
+<tr><td>Riding position (CdA)</td><td class="n">0.32 m²</td><td>Drops 0.29, hoods 0.32, tops 0.36. Type your own number under “Ride settings”.</td></tr>
+<tr><td>Rolling resistance (Crr)</td><td class="n">0.005</td><td>About 0.004 for fast road tyres on good asphalt, 0.006 or more for sturdy tyres or rough roads.</td></tr>
+<tr><td>FTP</td><td class="n">250 W</td><td>The power you can hold for about an hour. Used only for the zone colours, never for speed.</td></tr>
+<tr><td>Trainer resistance</td><td class="n">100%</td><td>How much of the real gradient you feel. Lower makes steep climbs easier to pedal, but the speed for the same watts is unchanged.</td></tr>
+</tbody></table></div>
+<div class="tbl"><table><caption>What speed to expect: 75 kg rider, 12 kg bike and gear, on the hoods, steady effort</caption>
+<thead><tr><th class="n">Power</th><th class="n">Flat road</th><th class="n">5% climb</th><th class="n">8% climb</th><th class="n">Whole lap alone</th></tr></thead><tbody>
+<tr><td class="n">150 W</td><td class="n">29.8 km/h</td><td class="n">10.8 km/h</td><td class="n">7.2 km/h</td><td class="n">1:35 h</td></tr>
+<tr><td class="n">200 W</td><td class="n">33.3 km/h</td><td class="n">14.1 km/h</td><td class="n">9.5 km/h</td><td class="n">1:20 h</td></tr>
+<tr><td class="n">250 W</td><td class="n">36.3 km/h</td><td class="n">17.1 km/h</td><td class="n">11.8 km/h</td><td class="n">1:10 h</td></tr>
+</tbody></table></div>
+<p>Weight matters most uphill. At 200 W, a rider of 60 kg does 16.4 km/h on a 5% climb and one of 90 kg does 12.3 km/h. On the flat the difference is less than 1 km/h.</p>
+<p><b>Bends and descents.</b> With “Realistic speed on descents and in bends” on, the simulator slows you before a bend to a speed the bend can take. It does not limit you on straight roads. You can switch it off under <b>Ride settings</b>.</p>
+<p>The two weights are in kilograms; divide pounds by 2.2. If you type a number outside the possible range, the field changes to the nearest one that can be used.</p>
+<p>Settings can only be changed on the start screen, before a ride. Forgot one? Before you have started pedalling, press <kbd>Esc</kbd> and <b>Back to the start screen</b>.</p>
+</section>
+<section id="ghosts">
+<h2>Best times and ghosts</h2>
+<p>In Individual you can ride against your own best times. A grey ghost rides your best whole lap. A white ghost rides your best time on each segment: it starts beside you on the start line and disappears at the finish line. Choose which ones to show under <b>Ghost riders</b> in box 3.</p>
+<div class="note"><p><b>From the start there are no best times, and so no ghosts.</b> You add the first ones yourself, in one of the three ways below. After that, a better time in the simulator replaces the old one by itself.</p></div>
+<ol>
+<li><b>Load an earlier ride.</b> Under <b>Your best times and ghosts</b>, choose a FIT, GPX or TCX file. The simulator finds the lap and the segments in it. The file is read in the browser and not sent anywhere. FIT files saved by the simulator work too, so you can race your last ride.</li>
+<li><b>Type the times.</b> Write the time next to the lap or a segment, as <code>m:ss</code> or <code>h:mm:ss</code>, and press <b>Save the times I typed</b>. The ghost then rides at the steady power that gives exactly that time with your profile. A typed time replaces the old one, even if it is slower.</li>
+<li><b>Fetch them from Strava.</b> See <a href="#strava">Strava</a>.</li>
+</ol>
+<figure><img src="img/best-times.jpg" width="1106" height="652" loading="lazy" alt="The table with best times for the lap and the eleven segments"><figcaption>Best times for the lap and the segments, and where each one came from.</figcaption></figure>
+<p>The clock for a whole lap starts at the end of the short run-in to the statue, 57 m after the start.</p>
+<div class="tbl"><table><caption>The segments on the loop. The names are the ones used on Strava.</caption>
+<thead><tr><th>Segment</th><th class="n">Starts at</th><th class="n">Length</th><th class="n">Climbing</th></tr></thead><tbody>
+<tr><td>Kongsveien</td><td class="n">0.1 km</td><td class="n">1.9 km</td><td class="n">95 m</td></tr>
+<tr><td>Ekebergveien</td><td class="n">3.3 km</td><td class="n">2.3 km</td><td class="n">20 m</td></tr>
+<tr><td>Ekebergveien DH</td><td class="n">5.8 km</td><td class="n">1.6 km</td><td class="n">1 m</td></tr>
+<tr><td>Hauketo–Kolbotn</td><td class="n">7.8 km</td><td class="n">3.9 km</td><td class="n">62 m</td></tr>
+<tr><td>Svartskog ODP sprint</td><td class="n">16.0 km</td><td class="n">2.4 km</td><td class="n">88 m</td></tr>
+<tr><td>Svartskog Fjordcruise!</td><td class="n">20.2 km</td><td class="n">5.0 km</td><td class="n">83 m</td></tr>
+<tr><td>Catch the ODP train</td><td class="n">25.5 km</td><td class="n">1.2 km</td><td class="n">10 m</td></tr>
+<tr><td>Herregårdsveien Climb</td><td class="n">27.5 km</td><td class="n">0.8 km</td><td class="n">42 m</td></tr>
+<tr><td>Solveien</td><td class="n">29.1 km</td><td class="n">0.6 km</td><td class="n">46 m</td></tr>
+<tr><td>Solveien fra Nordstrandveien</td><td class="n">30.4 km</td><td class="n">2.6 km</td><td class="n">56 m</td></tr>
+<tr><td>Kongsveien ned</td><td class="n">34.1 km</td><td class="n">1.7 km</td><td class="n">0 m</td></tr>
+</tbody></table></div>
+</section>
+<section id="save">
+<h2>Saving your ride</h2>
+<p>Press <kbd>Space</kbd> to pause. From there you can <b>Continue</b>, <b>End and save</b>, or <b>End without saving</b> (press twice, since the ride cannot be brought back). After a full lap the same page opens by itself. You can continue for another lap, or end.</p>
+<p><b>End and save</b> makes a FIT file with position, height, distance, speed, power, cadence and heart rate for every second.</p>
+<ul>
+<li>If Strava is not connected, the file is downloaded at once, with a name like <code>dawn-patrol-2026-12-30.fit</code>.</li>
+<li>If Strava is connected, the ride is uploaded. You can still press <b>Download FIT file</b>. If the upload fails, the file is downloaded instead.</li>
+<li>A ride with <b>Try without a trainer</b> is never uploaded by itself. The file is downloaded, and you can press <b>Upload to Strava</b> if you want it there.</li>
+</ul>
+<figure><img src="img/saved.jpg" width="1280" height="720" loading="lazy" alt="The page after a ride, with distance, time, average power and buttons"><figcaption>After “End and save”.</figcaption></figure>
+<h3>If the browser closes during a ride</h3>
+<p>A copy of the ride is stored in the browser every 30 seconds. The next time you open the simulator in the same browser, the start screen says that an earlier ride was not ended. Press <b>Save it</b> to get the file, or <b>Discard</b>. After a ride that <em>was</em> saved, the start screen says so and lets you download the file once more, until you press OK or start a new ride.</p>
+</section>
+<section id="strava">
+<h2>Strava</h2>
+<h3 id="manual-upload">The easy way: upload the file yourself</h3>
+<ol>
+<li>End the ride with <b>End and save</b>. The FIT file is in your downloads.</li>
+<li>Go to <a href="https://www.strava.com/upload/select">strava.com/upload/select</a>, choose the file, give the ride a name and save it.</li>
+</ol>
+<p>The file is marked as a virtual ride. Nothing has to be connected for this.</p>
+<h3 id="strava-connect">The automatic way: connect with your own key</h3>
+<p>Connected to Strava, the simulator uploads each ride when it ends and can fetch your best times. The simulator has no server where a shared key could be kept safe, so each rider makes a key of their own at Strava. You do it once, and it takes about five minutes.</p>
+<ol class="steps">
+<li><b>Open Strava’s page for keys.</b> Go to <a href="https://www.strava.com/settings/api">strava.com/settings/api</a> and log in. The first time, Strava shows a form for creating an application.</li>
+<li><b>Fill in the form</b> as in the picture. The one field that must be exactly right is <b>Authorization Callback Domain</b>: <code>pthorsen26.github.io</code>, without <code>https://</code> and without a slash. (If you opened the simulator as a file from your own disk, write <code>localhost</code> instead.) Accept Strava’s terms and press Create. Strava then asks for an icon; any picture will do.</li>
+<li><b>Copy two values.</b> The page now shows a “Client ID” (a number) and a “Client Secret” (press Show). Do not use the access token or refresh token on the same page.</li>
+<li><b>Paste them in the simulator.</b> On the start screen, open <b>Strava</b>, press <b>Connect</b>, and paste the two values.</li>
+<li><b>Press “1. Open Strava and authorise”.</b> Leave both boxes ticked and press Authorize. Strava sends you back to the simulator, and it says “Connected”.</li>
+</ol>
+<figure><img src="img/strava-form.jpg" width="560" height="392" loading="lazy" alt="Sketch of the form on Strava with what to write in each field"><figcaption>What to write in Strava’s form. This is a sketch; the real form may look a little different.</figcaption></figure>
+<p>If you use the simulator as a file from your disk, step 5 ends differently: Strava opens a page that “can’t be reached”. That is correct. Copy the whole address of that page, paste it into the field “2. Paste the address” and press <b>Finish</b>. The full guide is in the simulator, under <b>Strava → How to connect to Strava</b>.</p>
+<p>The simulator asks for two permissions: to upload activities, and to read your own segment times. It never changes or deletes anything on Strava. To stop automatic uploads, untick <b>Upload automatically when a ride ends</b>.</p>
+<h3>Fetch your best times</h3>
+<p>Open <b>Your best times and ghosts</b> and press <b>Fetch best times from Strava</b>. You get your best time for the lap and for each segment you have ridden. If Strava also gives the speed along the way, the ghost rides exactly as you did. If not, it rides at an even effort. The faster of the saved and the fetched time is kept.</p>
+<h3>Disconnect</h3>
+<p>Under <b>Strava</b>, press <b>Change</b> and then <b>Disconnect</b>. The keys are deleted from the browser. To remove the access at Strava as well, go to <a href="https://www.strava.com/settings/apps">strava.com/settings/apps</a>.</p>
+</section>
+<section id="pictures">
+<h2>Screenshots</h2>
+<p>Press <kbd>P</kbd>, the <b>Screenshot</b> button, or <kbd>B</kbd> on the Zwift Ride controllers. The picture shows the view without the panels, with one line of text: distance, time, watts, heart rate if you have it, speed and gradient.</p>
+<p>The pictures are shown when you pause and when the ride ends. Click one to download it, or press <b>Download screenshots</b>. <b>Download them before you press New ride or close the page</b>, because they are not kept after that. Strava does not accept pictures from other apps, so add them to the activity yourself.</p>
+</section>
+<section id="graphics">
+<h2>Graphics and frame rate</h2>
+<p>Open <b>View and graphics</b> on the start screen.</p>
+<ul>
+<li><b>Auto</b> starts at the Balanced level. If your computer cannot keep up, it also tries without shadows, and stays there if it helps.</li>
+<li><b>Performance</b> has no shadows, a shorter view and a less sharp picture. <b>High</b> has better shadows, more trees and a longer view, and needs a good graphics card.</li>
+<li>At every level the sharpness is adjusted while you ride, to stay at about 50 frames per second or better.</li>
+<li><b>Performance test</b> flies a fixed stretch for 30 seconds at each of the three levels, and picks the best one that holds 60 frames per second. Press <kbd>Esc</kbd> to cancel.</li>
+</ul>
+<p><b>Numbers too small to read from the bike?</b> They grow with the window. Under <b>Size of the numbers while you ride</b> you can also choose Large or Extra large.</p>
+<p>The simulator asks the browser to keep the screen on while you ride. If it goes dark anyway, for example because of battery saving, change the screen setting on your computer.</p>
+<p>The number of frames per second is shown at the bottom right while you ride. If it is always very low, see the <a href="#troubleshooting">troubleshooting table</a>.</p>
+</section>
+<section id="report">
+<h2>Report a problem or an idea</h2>
+<h3>Something looks wrong on the route</h3>
+<p>Press <kbd>M</kbd>, the <b>Report</b> button, or the up arrow on the left Zwift Ride controller when you pass the spot. The place and a small picture are saved at once, and the ride goes on. For a few seconds you can choose a category with <kbd>1</kbd>–<kbd>6</kbd>.</p>
+<p>After the ride, open <b>Places you reported</b> on the start screen. Write what is wrong and how it is in reality, and press <b>Send …</b> With several places, press <b>Next place</b> after each one. The list shows which ones you have sent.</p>
+<h3>Bugs, ideas and everything else</h3>
+<p>Press <b>Report a problem or idea</b> on the start screen or the pause page.</p>
+<figure><img src="img/report.jpg" width="1280" height="720" loading="lazy" alt="The report dialog with a text field and a preview of what will be sent"><figcaption>The dialog shows exactly what will be sent.</figcaption></figure>
+<ul>
+<li><b>Send on GitHub</b> opens a filled-in form in a new tab. GitHub gets the text when the form opens, and it becomes <b>public</b> when you submit it. All you need is a free GitHub account.</li>
+<li>The link cannot carry a picture. Press <b>Copy picture</b>, and paste it into the description on GitHub with <kbd>Ctrl</kbd>+<kbd>V</kbd>.</li>
+<li><b>No GitHub account?</b> <b>Save as file</b> saves the report on your computer. It is not sent to anyone, so you must pass it on yourself, for example to the person who told you about the simulator.</li>
+<li>Is it about a trainer or another device? Write the brand and model; the simulator does not add them. <b>Copy the log</b> in the dialog, and paste it into the description.</li>
+</ul>
+<p>You can also write directly at <a href="https://github.com/pthorsen26/oslo-dawn-patrol-sim/issues/new/choose">GitHub</a>. A report about a trainer that works is just as welcome as one about a trainer that does not.</p>
+</section>
+<section id="troubleshooting">
+<h2>Troubleshooting</h2>
+<div class="tbl"><table>
+<thead><tr><th>Problem</th><th>What to do</th></tr></thead><tbody>
+<tr><td>“This browser cannot connect to Bluetooth devices”</td><td>Use Chrome or Edge on a computer. Firefox, Safari and all browsers on iPhone and iPad lack this function.</td></tr>
+<tr><td>“Bluetooth is off or missing on this computer”</td><td>Turn on Bluetooth in the system settings and reload the page. On a Mac, also allow Chrome or Edge to use Bluetooth under Privacy &amp; Security.</td></tr>
+<tr><td>“The browser is not allowed to use Bluetooth”</td><td>Allow Bluetooth for Chrome or Edge in the system settings (on a Mac: Privacy &amp; Security → Bluetooth), restart the browser and connect again.</td></tr>
+<tr><td>“Could not connect”</td><td>The trainer was found but did not answer. Pedal to wake it, close other apps that use it, and press Connect again. If it still fails, unplug the trainer for ten seconds.</td></tr>
+<tr><td>“Trainer connection lost” during a ride</td><td>Wait; the simulator is trying to reconnect, and your ride is kept. Is it taking long? Press Space and <b>Connect the trainer again</b>. If it happens often, move the computer closer to the trainer.</td></tr>
+<tr><td>The trainer is not in the list</td><td>Pedal to wake it. Close Zwift, the Wahoo app and other training apps on every device nearby, phones too. Move the computer closer.</td></tr>
+<tr><td>The trainer says “power only”</td><td>Update the trainer’s firmware in the maker’s app and connect again. If it stays like this, the trainer does not offer a way to control it that the simulator knows. You can still ride.</td></tr>
+<tr><td>The resistance does not change when shifting</td><td>Under <b>Advanced and troubleshooting</b>, set “Virtual shifting on the trainer” to <b>Standard (FTMS)</b>, and connect the trainer again.</td></tr>
+<tr><td>The climbs feel too hard or too easy</td><td>First check “Gears” in box 1: with the bike’s own gears it must be <b>Normal gears on the bike</b>. Too hard: lower “Trainer resistance” under <b>Ride settings</b>. With standard FTMS, also check the two fields described under <a href="#connect">Other trainers with FTMS</a>.</td></tr>
+<tr><td>“The buttons are locked by their firmware”</td><td>Start Zwift once with the controllers, close Zwift, and try again. Or shift with the arrow keys.</td></tr>
+<tr><td>The Zwift Ride controllers are not in the list</td><td>Press “Show all Zwift devices” and pick the left controller.</td></tr>
+<tr><td>“Connect your trainer first”</td><td>Start needs a connected trainer. Use “Try without a trainer” to look around.</td></tr>
+<tr><td>The speed is lower than I expected</td><td>Compare with the <a href="#speed">table of speeds</a>. Check both weights and the riding position. In bends the speed is limited on purpose.</td></tr>
+<tr><td>I cannot pass the road captains</td><td>That is the rule in the groups, except on <a href="#sprint">the free sprint</a>. Choose Individual to ride freely.</td></tr>
+<tr><td>I see no ghosts</td><td>You need best times first; see <a href="#ghosts">Best times and ghosts</a>. Ghosts only ride in Individual, and the lap ghost is drawn only within 600 m of you.</td></tr>
+<tr><td>The picture is very choppy, or a warning says that 3D is drawn without the graphics card</td><td>Turn on “Use graphics acceleration when available” under System in the browser settings, and restart the browser. Close other heavy programs, and run the <a href="#graphics">performance test</a>.</td></tr>
+<tr><td>“The 3D view could not be started”</td><td>Reload the page. If the message says that the data are damaged, the download was not complete.</td></tr>
+<tr><td>The ride pauses by itself</td><td>It does so when you stand still without pedalling for three seconds. Pedal to continue. If you <em>are</em> pedalling, look for a message about the trainer connection.</td></tr>
+<tr><td>The screen goes dark during a ride</td><td>The simulator asks the browser to keep the screen on, but battery saving can stop it. Plug in the computer, or change its screen setting.</td></tr>
+<tr><td>Strava shows an error about “redirect_uri”</td><td>“Authorization Callback Domain” is wrong. See step 2 under <a href="#strava-connect">Strava</a>.</td></tr>
+<tr><td>The Strava upload failed</td><td>The FIT file has been downloaded. Upload it yourself; see <a href="#manual-upload">the easy way</a>.</td></tr>
+<tr><td>My settings are gone</td><td>They are stored per browser and per address. They are not shared between Chrome and Edge, and they disappear if you clear the browser’s site data or use a private window.</td></tr>
+</tbody></table></div>
+<p>Still stuck? Open <b>Advanced and troubleshooting</b>, press <b>Copy the log</b>, and paste it into a <a href="https://github.com/pthorsen26/oslo-dawn-patrol-sim/issues/new/choose">report</a>. The log contains the names of your Bluetooth devices. Your Strava keys are removed from it.</p>
+</section>
+<section id="update">
+<h2>Updating, and riding offline</h2>
+<p>You always get the newest version when you open the page. The version is shown at the top right of the start screen, and the changes are listed in the <a href="https://github.com/pthorsen26/oslo-dawn-patrol-sim/blob/main/CHANGELOG.md">change log</a>. If you still see an old version, reload with <kbd>Ctrl</kbd>+<kbd>F5</kbd>. Your settings and best times are kept.</p>
+<p>The simulator is a single file, so you can also keep a copy on your computer for your own use and ride without internet. Right-click <a href="https://pthorsen26.github.io/oslo-dawn-patrol-sim/index.html">this link</a>, choose “Save link as”, and open the saved file in Chrome or Edge. Do not use “Save page as” from inside the simulator; the landscape would be missing. The copy does not update itself, it does not share settings with the web version, and Strava must be connected separately.</p>
+</section>
+<section id="privacy">
+<h2>Privacy</h2>
+<p>The simulator has no server, no user accounts, no cookies and no statistics about visitors.</p>
+<ul>
+<li>Your weight, settings, best times, reports, the copy of an unfinished ride and your Strava keys are stored only in your browser, on your computer.</li>
+<li>Data goes to Strava only if you connect it yourself.</li>
+<li>A report goes to GitHub only when you press “Send on GitHub”. GitHub then gets the text, and it becomes public when you submit it. It contains the text, the place, the mode and camera, the version, the browser, the graphics card, the quality and the frame rate. It contains no weight, power, heart rate, Strava information or device names.</li>
+<li>The page is hosted by GitHub. Like any web host, GitHub can see the network address (IP) of visitors.</li>
+</ul>
+<p>To delete everything, clear the site data for this page in the browser settings. More details are in <a href="https://github.com/pthorsen26/oslo-dawn-patrol-sim/blob/main/PRIVACY.md">PRIVACY.md</a>.</p>
+</section>
+<section id="safety">
+<h2>Safety</h2>
+<div class="note"><p><b>You ride at your own risk.</b> Stop at once if you feel dizzy, sick or have pain in the chest.</p></div>
+<ul>
+<li>If you have a heart condition or other health problems, or have not trained for a long time, talk to a doctor before hard rides.</li>
+<li>Check that the bike sits firmly in the trainer, and that the trainer stands steady.</li>
+<li>Keep children and animals away from the wheels, the chain and the trainer.</li>
+<li>Use a fan, drink enough, and keep cables and the computer away from sweat.</li>
+<li>The numbers come from your trainer and strap. They are for training, not for medical use.</li>
+<li>The 3D world is a simplified model. Do not use it to judge traffic, right of way or bends on the real roads.</li>
+</ul>
+</section>
+<section id="credits">
+<h2>Credits and licences</h2>
+<p>Free to use for your own, non-commercial riding. All other rights reserved; see the <a href="https://github.com/pthorsen26/oslo-dawn-patrol-sim/blob/main/LICENSE">licence</a>. This does not apply to the parts below, which keep their own licences.</p>
+<ul>
+<li><b>Roads, buildings, place names and the riding line:</b> based on data from <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>, available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a>. The map database derived from them is available under the same licence to anyone who asks.</li>
+<li><b>Terrain and building heights:</b> the Norwegian national elevation model (Nasjonal høydemodell), © Kartverket, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The data have been processed.</li>
+<li><b>Roof and ground colours:</b> taken from aerial imagery (Esri World Imagery: Esri, Maxar, Earthstar Geographics).</li>
+<li><b>House colours and property boundaries, partly:</b> road photos (Vegbilder). Contains data under the Norwegian licence for Open Government data (<a href="https://data.norge.no/nlod/en/2.0">NLOD</a>) distributed by Statens vegvesen, the Norwegian Public Roads Administration.</li>
+<li><b>House colours and property boundaries, partly:</b> images on Mapillary (mapillary.com), © the contributors (BYM_OlaJuulHolm, KommuneTore, pbb), <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The images themselves are not in the file.</li>
+<li><b>Some house colours, facades and roadside details:</b> set by looking at Google 3D imagery during development. No Google images are in the file, and no licence or approval by Google is claimed.</li>
+<li><b>3D graphics:</b> <a href="https://threejs.org/">three.js</a>, © 2010–2026 three.js authors, MIT licence.</li>
+</ul>
+<p>The full texts are in <a href="https://github.com/pthorsen26/oslo-dawn-patrol-sim/blob/main/CREDITS.md">CREDITS.md</a>. Zwift, Wahoo, KICKR and Strava are names that belong to their owners.</p>
+</section>
+</main>
+</div>
+<footer><div>Oslo Dawn Patrol simulator, a private hobby project. Map data: © OpenStreetMap contributors and © Kartverket. <a href="https://github.com/pthorsen26/oslo-dawn-patrol-sim">Project page on GitHub</a>.</div></footer>
+</body>
+</html>

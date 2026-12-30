@@ -1,0 +1,22 @@
+name: Idea
+description: Something you would like the simulator to do.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is a hobby project with one maintainer, so not every idea can be built. All of them are read.
+        Reports are public. Please leave out personal information, Strava keys and files from your rides.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What would you like, and what would you use it for?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Optional
