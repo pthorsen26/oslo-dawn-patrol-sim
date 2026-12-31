@@ -2,6 +2,14 @@
 
 The version is shown at the top right of the start screen.
 
+## 1.0.0-beta.3
+
+- **The road captains ride at the speed of the real groups.** Before, they were too slow. Group 1 now averages 28.9 km/h (was 27.2) and Group 2 26.7 km/h (was 24.6). It takes more watts to follow them: for a 75 kg rider about 180 W in Group 1 (was 160) and about 150 W in Group 2 (was 130). If a group has become too hard, try Group 2 or Individual.
+- **They brake and speed up in the right places.** Before, their speed came about three seconds late, so they carried too much or too little speed into bends and climbs. In a climb right after a bend, they no longer speed up again in the climb.
+- **Lighter pedalling on the wheel.** While the captains hold you back, extra watts give no extra speed. The trainer now gets a little lighter then, like about 1 percentage point less gradient at most. It goes back to normal within a few seconds when you need your watts to stay with them, or when the gap opens. The gradient and the watts on the screen, your speed and the saved file are not changed by it. It is on from the start, and you can switch it off under “Ride settings”.
+
+These changes have been tested with simulated trainers and simulated riders, not yet on real equipment.
+
 ## 1.0.0-beta.2
 
 - **Trainers with standard FTMS: the simulator only says that it controls the resistance when the trainer has accepted it.** The start screen shows three things: connected, receiving power, and controlling resistance. If the trainer refuses, the simulator says so and what to do. You can ride anyway.
