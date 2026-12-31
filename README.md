@@ -10,7 +10,7 @@ Ride the real 35.8 km Oslo Dawn Patrol loop in 3D, indoors on your own smart tra
 - **Along the road:** trees, shrubs and hedges with leaves and branches, and house colours, hedges and fences partly read from open street images.
 - **Speed from your watts**, your weight, the gradient, and air and rolling resistance. No hidden bonus.
 - **Three ways to ride:** alone or against ghosts of your own best times, or in Group 1 or Group 2 behind two road captains.
-- **Your ride as a FIT file**, and upload to Strava if you connect it with your own key.
+- **Your ride as a FIT file**, saved on your computer. Upload to Strava is optional, with your own key.
 - **Private:** everything you enter stays in your browser.
 
 No trainer at hand? Press **Try without a trainer** and use the keyboard.
@@ -22,6 +22,7 @@ No trainer at hand? Press **Try without a trainer** and use the keyboard.
 | **Browser** | Chrome or Edge on a computer with Bluetooth. Not Firefox or Safari, and not iPhone or iPad. |
 | **Smart trainers** | Trainers with the Bluetooth standard FTMS, or with the Zwift protocol for virtual shifting. |
 | **Wahoo KICKR CORE (original)** | Through the Zwift protocol or FTMS, depending on its firmware. |
+| **Is the resistance controlled?** | The start screen and the status line show it: connected, receiving power, and controlling the resistance. |
 | **Power-only trainers and power meters** | You get speed from your watts, but the resistance does not follow the gradient. |
 | **Shifting** | Arrow keys, Zwift Ride controllers, or the ordinary gears on your bike (choose it under “Gears”). |
 | **Heart rate** | Any strap with the standard Bluetooth heart-rate service. |

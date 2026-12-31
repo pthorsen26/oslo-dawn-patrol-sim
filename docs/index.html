@@ -29,7 +29,7 @@
       <path d="M41 57c10-5 28-5 38 0v-5c-10-4-28-4-38 0z"/>
     </g>
   </svg>
-<div><h1>Oslo <em>Dawn Patrol</em></h1><p>User manual, for version 1.0.0-beta.1</p></div>
+<div><h1>Oslo <em>Dawn Patrol</em></h1><p>User manual, for version 1.0.0-beta.2</p></div>
 <p class="go"><a class="btn" href="../">Open the simulator</a></p>
 </div></header>
 <div class="wrap">
@@ -97,14 +97,29 @@
 <li><b>Physical gear ratio (chainring/sprocket):</b> the teeth in front divided by the teeth at the back of the gear the chain is in. For 40 and 14 it is 2.857, which is the value set from the start. Leave the chain in that gear.</li>
 <li><b>Weight the trainer assumes:</b> the rider weight the trainer uses for its own calculation. The value from the start is 85 kg. If climbs feel too light, lower it; if they feel too heavy, raise it.</li>
 </ul>
+<h3 id="states">What the three dots under the trainer mean</h3>
+<div class="tbl"><table><tbody>
+<tr><td>Connected</td><td>The Bluetooth connection is up.</td></tr>
+<tr><td>Receiving power</td><td>Watts are arriving now. “No power yet” means that the trainer is quiet: pedal a few turns.</td></tr>
+<tr><td>Controlling resistance</td><td>The trainer has accepted control, so the climbs get harder. Some trainers do not take a very steep gradient. They then get the steepest one they accept, and the simulator tells you.</td></tr>
+<tr><td>Resistance not confirmed</td><td>The simulator sends the gradient, but the trainer never answers. Some older trainers obey all the same. Ride a climb and feel whether it gets harder.</td></tr>
+<tr><td>Resistance refused</td><td>The trainer cannot be controlled now. You can ride on your watts, but the climbs will not get harder. The text beside the trainer says why:
+<ul>
+<li><b>Another app has control</b> (the most common reason): close other apps that use the trainer, also on your phone, and press <b>Connect again</b>, or <b>Connect the trainer again</b> on the pause page.</li>
+<li><b>The trainer rejects the resistance:</b> the simulator keeps trying by itself. Press <b>Connect again</b> if it does not help.</li>
+<li><b>The commands do not get through:</b> turn the trainer off and on.</li>
+</ul></td></tr>
+<tr><td>No resistance control</td><td>The trainer or power meter only sends power.</td></tr>
+</tbody></table></div>
+<p>If the connection is lost during a ride, the simulator connects again by itself. A trainer with standard FTMS then gets the climb back over about four seconds, not as a sudden jump.</p>
 <h3>Power-only trainers and power meters</h3>
-<p>A trainer or power meter that only sends power can be used too. Your speed is worked out from the watts as usual, but the resistance does not follow the gradient. You make the resistance yourself, with the gears on the bike. The dot next to “Trainer” is then yellow instead of green, and the gear display is hidden.</p>
+<p>A trainer or power meter that only sends power can be used too. Your speed is worked out from the watts as usual, but the resistance does not follow the gradient. You make the resistance yourself, with the gears on the bike. The start screen then says “No resistance control”, and the gear display is hidden.</p>
 <h3 id="buttons">Zwift Ride controllers</h3>
 <p>Press <b>Connect</b> next to “Zwift Ride buttons” and pick the left controller; it passes on the presses from both sides. If the list is empty, press <b>Show all Zwift devices</b> on the start screen.</p>
 <p>If the message says that the buttons are locked by their firmware, the controllers hide their Bluetooth service until Zwift has unlocked them. Start Zwift once, connect the controllers there, close Zwift and try again. The arrow keys always work.</p>
 <h3 id="gears">Ordinary gears on the bike</h3>
 <p>If you want to shift with the derailleurs on your bike, choose <b>Normal gears on the bike</b> under “Gears”. Shift as you do outdoors; the trainer follows the gradient. The gear display is hidden, and the arrow keys and shift buttons only show a reminder.</p>
-<div class="pair"><figure class="narrow"><img src="img/connect.jpg" width="357" height="393" loading="lazy" alt="The Connect box with all three devices connected, and Gears set to buttons or arrow keys"><figcaption>Virtual gears: the trainer does the shifting.</figcaption></figure><figure class="narrow"><img src="img/connect-bikegears.jpg" width="357" height="393" loading="lazy" alt="The Connect box with Gears set to normal gears on the bike"><figcaption>Normal gears on the bike.</figcaption></figure></div>
+<div class="pair"><figure class="narrow"><img src="img/connect.jpg" width="357" height="410" loading="lazy" alt="The Connect box with all three devices connected, and Gears set to buttons or arrow keys"><figcaption>Virtual gears: the trainer does the shifting.</figcaption></figure><figure class="narrow"><img src="img/connect-bikegears.jpg" width="357" height="410" loading="lazy" alt="The Connect box with Gears set to normal gears on the bike"><figcaption>Normal gears on the bike.</figcaption></figure></div>
 <h3>Heart-rate strap</h3>
 <p>Any strap with the standard Bluetooth heart-rate service works. Put it on first; most straps only switch on when they touch your skin. If your trainer passes on heart rate through the Zwift protocol, that value is used when no strap is connected.</p>
 </section>
@@ -152,7 +167,7 @@
  <span class="sw" style="background:#5aa9e6"></span>downhill, <span class="sw" style="background:#57d18a"></span>flat (up to 2%), <span class="sw" style="background:#ffd166"></span>2–5%, <span class="sw" style="background:#ff8a3d"></span>5–8%, <span class="sw" style="background:#ff5a4f"></span>8% or more. An orange line along the top marks a segment.</li>
 <li><b>Map and full profile.</b> The white dot is you, the grey dot is the ghost for the whole lap, and a yellow-green dot is the road captains.</li>
 <li><b>Gap.</b> In Individual: the time you are ahead (−) or behind (+) your best lap. In a group: the distance to the road captains, and DRAFTING when you have a draft.</li>
-<li><b>Status and buttons.</b> The dots are green when a device is connected, yellow while it connects or when only power is available, and red when the connection is lost. Then frames per second (not shown in this picture), and buttons to report a place, take a screenshot and open the menu.</li>
+<li><b>Status and buttons.</b> The dot for the trainer is green when power is arriving and the resistance is controlled (or the trainer only sends power, and that is all it can do). It is yellow when something is missing, and the text says what: “no power”, “power only” or “resistance not confirmed”. The other dots are green when the device is connected. Red means that the connection is lost. Then frames per second (not shown in this picture), and buttons to report a place, take a screenshot and open the menu.</li>
 </ol>
 </section>
 <section id="controls">
@@ -238,7 +253,7 @@
 <section id="save">
 <h2>Saving your ride</h2>
 <p>Press <kbd>Space</kbd> to pause. From there you can <b>Continue</b>, <b>End and save</b>, or <b>End without saving</b> (press twice, since the ride cannot be brought back). After a full lap the same page opens by itself. You can continue for another lap, or end.</p>
-<p><b>End and save</b> makes a FIT file with position, height, distance, speed, power, cadence and heart rate for every second.</p>
+<p><b>End and save</b> makes a FIT file with position, height, distance, speed, power, cadence and heart rate for every second. The distance in the file starts at 0. Pauses are marked in it, and the time counts only while you ride (and while you wait for the road captains). If you ride more than one lap, each lap is listed.</p>
 <ul>
 <li>If Strava is not connected, the file is downloaded at once, with a name like <code>dawn-patrol-2026-12-30.fit</code>.</li>
 <li>If Strava is connected, the ride is uploaded. You can still press <b>Download FIT file</b>. If the upload fails, the file is downloaded instead.</li>
@@ -257,19 +272,19 @@
 </ol>
 <p>The file is marked as a virtual ride. Nothing has to be connected for this.</p>
 <h3 id="strava-connect">The automatic way: connect with your own key</h3>
-<p>Connected to Strava, the simulator uploads each ride when it ends and can fetch your best times. The simulator has no server where a shared key could be kept safe, so each rider makes a key of their own at Strava. You do it once, and it takes about five minutes.</p>
+<p>You do not need this: the FIT file above is the simple way. Connected to Strava, the simulator uploads each ride for you when it ends. The simulator has no server where a shared key could be kept safe, so each rider makes a key of their own at Strava. You do it once, and it takes about five minutes.</p>
 <ol class="steps">
 <li><b>Open Strava’s page for keys.</b> Go to <a href="https://www.strava.com/settings/api">strava.com/settings/api</a> and log in. The first time, Strava shows a form for creating an application.</li>
 <li><b>Fill in the form</b> as in the picture. The one field that must be exactly right is <b>Authorization Callback Domain</b>: <code>pthorsen26.github.io</code>, without <code>https://</code> and without a slash. (If you opened the simulator as a file from your own disk, write <code>localhost</code> instead.) Accept Strava’s terms and press Create. Strava then asks for an icon; any picture will do.</li>
 <li><b>Copy two values.</b> The page now shows a “Client ID” (a number) and a “Client Secret” (press Show). Do not use the access token or refresh token on the same page.</li>
 <li><b>Paste them in the simulator.</b> On the start screen, open <b>Strava</b>, press <b>Connect</b>, and paste the two values.</li>
-<li><b>Press “1. Open Strava and authorise”.</b> Leave both boxes ticked and press Authorize. Strava sends you back to the simulator, and it says “Connected”.</li>
+<li><b>Press “1. Open Strava and authorise”.</b> Leave the box ticked and press Authorize. Strava sends you back to the simulator, and it says “Connected”.</li>
 </ol>
 <figure><img src="img/strava-form.jpg" width="560" height="392" loading="lazy" alt="Sketch of the form on Strava with what to write in each field"><figcaption>What to write in Strava’s form. This is a sketch; the real form may look a little different.</figcaption></figure>
 <p>If you use the simulator as a file from your disk, step 5 ends differently: Strava opens a page that “can’t be reached”. That is correct. Copy the whole address of that page, paste it into the field “2. Paste the address” and press <b>Finish</b>. The full guide is in the simulator, under <b>Strava → How to connect to Strava</b>.</p>
-<p>The simulator asks for two permissions: to upload activities, and to read your own segment times. It never changes or deletes anything on Strava. To stop automatic uploads, untick <b>Upload automatically when a ride ends</b>.</p>
+<p>Connecting asks for one permission: to upload activities. The simulator never changes or deletes anything on Strava. To stop automatic uploads, untick <b>Upload automatically when a ride ends</b>.</p>
 <h3>Fetch your best times</h3>
-<p>Open <b>Your best times and ghosts</b> and press <b>Fetch best times from Strava</b>. You get your best time for the lap and for each segment you have ridden. If Strava also gives the speed along the way, the ghost rides exactly as you did. If not, it rides at an even effort. The faster of the saved and the fetched time is kept. Uploading rides has been tested against the real Strava; fetching best times has not yet.</p>
+<p>Open <b>Your best times and ghosts</b> and press <b>Fetch best times from Strava</b>. The first time, the simulator asks for one more permission, because Strava keeps your segment times private: press <b>Give read access</b> and leave both boxes ticked. If you gave this in an earlier version, it still works. You get your best time for the lap and for each segment you have ridden. If Strava also gives the speed along the way, the ghost rides exactly as you did. If not, it rides at an even effort. The faster of the saved and the fetched time is kept. Uploading rides has been tested against the real Strava; fetching best times has not yet.</p>
 <h3>Disconnect</h3>
 <p>Under <b>Strava</b>, press <b>Change</b> and then <b>Disconnect</b>. The keys are deleted from the browser. To remove the access at Strava as well, go to <a href="https://www.strava.com/settings/apps">strava.com/settings/apps</a>.</p>
 </section>
@@ -318,6 +333,7 @@
 <tr><td>“Trainer connection lost” during a ride</td><td>Wait; the simulator is trying to reconnect, and your ride is kept. Is it taking long? Press Space and <b>Connect the trainer again</b>. If it happens often, move the computer closer to the trainer.</td></tr>
 <tr><td>The trainer is not in the list</td><td>Pedal to wake it. Close Zwift, the Wahoo app and other training apps on every device nearby, phones too. Move the computer closer.</td></tr>
 <tr><td>The trainer says “power only”</td><td>Update the trainer’s firmware in the maker’s app and connect again. If it stays like this, the trainer does not offer a way to control it that the simulator knows. You can still ride.</td></tr>
+<tr><td>“Power only: the climbs will not get harder”</td><td>The trainer cannot be controlled now. The rest of the message says why. If another app has control, close it, also on your phone, and press <b>Connect again</b>. See <a href="#states">what the dots mean</a>.</td></tr>
 <tr><td>The resistance does not change when shifting</td><td>Under <b>Advanced and troubleshooting</b>, set “Virtual shifting on the trainer” to <b>Standard (FTMS)</b>, and connect the trainer again.</td></tr>
 <tr><td>The climbs feel too hard or too easy</td><td>First check “Gears” in box 1: with the bike’s own gears it must be <b>Normal gears on the bike</b>. Too hard: lower “Trainer resistance” under <b>Ride settings</b>. With standard FTMS, also check the two fields described under <a href="#connect">Other trainers with FTMS</a>.</td></tr>
 <tr><td>“The buttons are locked by their firmware”</td><td>Start Zwift once with the controllers, close Zwift, and try again. Or shift with the arrow keys.</td></tr>

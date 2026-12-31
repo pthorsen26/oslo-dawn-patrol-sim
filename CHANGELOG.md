@@ -2,6 +2,19 @@
 
 The version is shown at the top right of the start screen.
 
+## 1.0.0-beta.2
+
+- **Trainers with standard FTMS: the simulator only says that it controls the resistance when the trainer has accepted it.** The start screen shows three things: connected, receiving power, and controlling resistance. If the trainer refuses, the simulator says so and what to do. You can ride anyway.
+- Trainers that never answer still work, marked “resistance not confirmed”.
+- A trainer that rejects a steep gradient gets the steepest one it accepts, and follows the road again as soon as it is less steep. If another app takes the trainer, the simulator asks for control again. If you stopped the trainer yourself, it is started again.
+- After a lost connection, a trainer with standard FTMS gets the climb back over about four seconds instead of as a jump. The same happens when a trainer accepts commands again after refusing them.
+- The dot for the trainer is green only when power is arriving and the resistance is controlled, or when the trainer only sends power.
+- **FIT files:** the distance starts at 0 also when the ride starts somewhere else on the loop. Pauses are marked, also short ones, and do not count as riding time. Each lap is listed. The numbers on the screen, in the file and in a recovered ride are the same.
+- **Strava:** connecting only asks to upload rides. Reading your segment times is asked for the first time you press “Fetch best times from Strava”. If you are already connected, everything works as before.
+- Saving the FIT file is presented as the simple way. Strava is optional.
+
+These changes have been tested with simulated devices and a simulated Strava, not yet on real equipment.
+
 ## 1.0.0-beta.1
 
 First public version. A preview that was online before it had simpler trees and hedges and brighter greens.
