@@ -10,11 +10,11 @@ The [terms of use](LICENSE) of the simulator do not apply to the parts listed he
 
 The map database derived from OpenStreetMap is available under the same licence to anyone who asks. To get it, open an [issue](https://github.com/pthorsen26/oslo-dawn-patrol-sim/issues/new/choose) with the title "Map database".
 
-**Terrain and building heights** come from the Norwegian national elevation model (Nasjonal høydemodell), © [Kartverket](https://www.kartverket.no/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The data have been processed.
+**Terrain, building heights and many of the trees and hedges** come from the Norwegian national elevation model (Nasjonal høydemodell), © [Kartverket](https://www.kartverket.no/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The data have been processed.
 
 ## Pictures used as a source for colours and shapes
 
-None of these pictures are in the simulator. They were used to work out colours, facades, roadside details and property boundaries.
+None of these pictures are in the simulator. They were used to work out colours, facades, road markings, roadside details, property boundaries, landmarks and the start statue.
 
 **Roof and ground colours** are taken from aerial imagery: Esri World Imagery (Esri, Maxar, Earthstar Geographics).
 
@@ -22,7 +22,13 @@ None of these pictures are in the simulator. They were used to work out colours,
 
 **House colours and property boundaries** are partly read from images on [Mapillary](https://www.mapillary.com/), © the contributors BYM_OlaJuulHolm, KommuneTore and pbb, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The information has been processed into colours and shapes in the 3D model.
 
-**Some house colours, facades and roadside details** were set by looking at Google 3D imagery during development. No Google images are in the simulator, and no licence or approval by Google is claimed.
+**Some landmarks and the start statue** were modelled by looking at photographs on Wikimedia Commons and other websites, and from facts on Wikipedia. The pictures are not in the simulator.
+
+**Some house colours, facades, road markings and roadside details** were set by looking at, and in places measuring in, Google 3D imagery during development. No Google images are in the simulator, and no licence or approval by Google is claimed.
+
+## The start statue
+
+**The red gnome statue at the start, also used as the logo,** is modelled on the sculpture “Santa” by Paul McCarthy. This project is not connected with or approved by the artist. The sculpture was unveiled in 2018 and stands by [Ekebergparken](https://ekebergparken.com/en/kunst/santa) in Oslo.
 
 ## Software
 

@@ -2,11 +2,12 @@
 
 Ride the real 35.8 km Oslo Dawn Patrol loop in 3D, indoors on your own smart trainer. It runs in the browser: nothing to install, no account, no subscription.
 
-**[▶ Open the simulator](https://pthorsen26.github.io/oslo-dawn-patrol-sim/)** (Chrome or Edge on a computer, about 44 MB) · **[User manual](https://pthorsen26.github.io/oslo-dawn-patrol-sim/docs/)**
+**[▶ Open the simulator](https://pthorsen26.github.io/oslo-dawn-patrol-sim/)** (Chrome or Edge on a computer, about 42 MB) · **[User manual](https://pthorsen26.github.io/oslo-dawn-patrol-sim/docs/)**
 
 ![The rider on Ekebergveien in the simulator, with power, speed, map and road profile on the screen](docs/img/screen.jpg)
 
 - **The whole loop as a 3D model**, 578 m of climbing, from the red gnome statue in Oslo gate by Kolbotn and Svartskog and back along the fjord.
+- **Along the road:** trees, shrubs and hedges with leaves and branches, and house colours, hedges and fences partly read from open street images.
 - **Speed from your watts**, your weight, the gradient, and air and rolling resistance. No hidden bonus.
 - **Three ways to ride:** alone or against ghosts of your own best times, or in Group 1 or Group 2 behind two road captains.
 - **Your ride as a FIT file**, and upload to Strava if you connect it with your own key.
@@ -25,13 +26,18 @@ No trainer at hand? Press **Try without a trainer** and use the keyboard.
 | **Shifting** | Arrow keys, Zwift Ride controllers, or the ordinary gears on your bike (choose it under “Gears”). |
 | **Heart rate** | Any strap with the standard Bluetooth heart-rate service. |
 
-The table shows what the simulator is built for. Few devices have been tried in practice so far. Please [tell us how yours works](https://github.com/pthorsen26/oslo-dawn-patrol-sim/issues/new/choose).
+The table shows what the simulator is built for.
+
+- **Tested on real equipment** (Chrome on Windows): the original Wahoo KICKR CORE, Zwift Ride controllers, a Bluetooth heart-rate strap, upload to Strava, and reconnecting by itself after the trainer lost power.
+- **Should work, but not tested yet:** other trainers with FTMS, power-only trainers and power meters, the ordinary gears on your bike, and fetching best times from Strava.
+
+Please [tell us how yours works](https://github.com/pthorsen26/oslo-dawn-patrol-sim/issues/new/choose).
 
 ## Status: beta
 
 Known limits:
 
-- Tested on real equipment: Wahoo KICKR CORE (first version), Zwift Ride buttons, a Bluetooth heart-rate strap and Strava upload, in Chrome on Windows. Other trainers, Edge and macOS should work but have had little or no testing: please report how it goes.
+- Most testing has been done with simulated devices, plus a few real rides. Edge, macOS and other trainers than the one above have had little or no testing.
 - You connect the devices again each time you open the page. That is how web Bluetooth works here.
 - It needs a graphics card that can draw 3D. The picture adapts, but old computers may be too slow.
 - The 3D world is a simplified model. Houses, colours, trees and fences differ from reality in places. Press **M** while you ride to report one.

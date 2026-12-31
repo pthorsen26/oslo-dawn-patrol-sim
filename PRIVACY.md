@@ -22,7 +22,7 @@ The storage belongs to the address `pthorsen26.github.io`. Other pages published
 
 - **Strava**, only if you connect it yourself: the rides you upload, and requests for your own best times when you press the button. The simulator contacts no other service while you use it.
 - **GitHub**, only if you press **Send on GitHub**. The text is then in the address of the page that opens, so GitHub gets it at once, and it becomes public when you submit it. The simulator shows exactly what will be in it first: the text, the place, the mode and camera, the version, your browser and system, the graphics card, the image quality and the frame rate. It contains no weight, power, heart rate, Strava information or device names.
-- **A list of reported places** leaves your computer only if you download it and give it to someone. It holds the places, your texts, the pictures, and the time and speed when you marked each place.
+- **Reports you save as a file, and the list of reported places,** leave your computer only if you give the file to someone. A general report holds the same text as a report sent on GitHub. A file with reported places holds the places, your texts, the pictures, and the time and speed when you marked each place.
 - **Bluetooth:** the simulator sends the gradient, the gear and, with the Zwift protocol, your weight and the weight of the bike to your trainer.
 
 ## The web host
