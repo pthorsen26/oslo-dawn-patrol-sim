@@ -2,6 +2,11 @@
 
 The version is shown at the top right of the start screen.
 
+## 1.0.0-beta.4
+
+- **Ingierstrandveien:** the smooth grey rock walls beside the road now look like broken rock, with blocks, ledges and a little moss.
+- **Solveien:** the ragged green strip beside the road at 30.0 km is now a bank with bushes and an even asphalt edge.
+
 ## 1.0.0-beta.3
 
 - **The road captains ride at the speed of the real groups.** Before, they were too slow. Group 1 now averages 28.9 km/h (was 27.2) and Group 2 26.7 km/h (was 24.6). It takes more watts to follow them: for a 75 kg rider about 180 W in Group 1 (was 160) and about 150 W in Group 2 (was 130). If a group has become too hard, try Group 2 or Individual.
